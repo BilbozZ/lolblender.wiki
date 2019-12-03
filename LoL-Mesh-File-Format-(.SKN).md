@@ -5,11 +5,11 @@ Version 1 is the simplest. It has a header, a materials block, a meta-data block
 # Format (Versions 1, 2, and 4)
 Field | Type | Size (bytes) | Condition | Description
 ------|------|--------------|-----------|-------------
-header | [SKN File Header](https://github.com/lispascal/lolblender/wiki/LoL-Mesh-File-Format-(.SKN)#skn-file-header)  | 8	  | |
-MaterialHeader * [Material Count](https://github.com/lispascal/lolblender/wiki/LoL-Mesh-File-Format-(.SKN)#skn-file-header) | [Material Header Data](https://github.com/lispascal/lolblender/wiki/LoL-Mesh-File-Format-(.SKN)#material-header) | 80*[Material Count](https://github.com/lispascal/lolblender/wiki/LoL-Mesh-File-Format-(.SKN)#skn-file-header) | |
-metaData | [Meta-Data Block](https://github.com/lispascal/lolblender/wiki/LoL-Mesh-File-Format-(.SKN)#meta-data-block) | 12-60 |  | Contains numIndices & numVertices
+header | [SKN File Header](LoL-Mesh-File-Format-(.SKN)#skn-file-header)  | 8	  | |
+MaterialHeader * [Material Count](LoL-Mesh-File-Format-(.SKN)#skn-file-header) | [Material Header Data](LoL-Mesh-File-Format-(.SKN)#material-header) | 80*[Material Count](LoL-Mesh-File-Format-(.SKN)#skn-file-header) | |
+metaData | [Meta-Data Block](LoL-Mesh-File-Format-(.SKN)#meta-data-block) | 12-60 |  | Contains numIndices & numVertices
 indices | ushort | 2 * numIndices	  | |
-vertices | [Vertex Data](https://github.com/lispascal/lolblender/wiki/LoL-Mesh-File-Format-(.SKN)#single-vertex-data) * \[numVertices\]  | [Vertex Size](https://github.com/lispascal/lolblender/wiki/LoL-Mesh-File-Format-(.SKN)#meta-data-block) * numVertices | | 
+vertices | [Vertex Data](LoL-Mesh-File-Format-(.SKN)#single-vertex-data) * \[numVertices\]  | [Vertex Size](LoL-Mesh-File-Format-(.SKN)#meta-data-block) * numVertices | | 
 endTab | int[3] | 12 | version >= 2 | Unknown data
        |        | variable  |       | total   
 

@@ -5,8 +5,8 @@ Version 1 and 2 are alike, while version 4 is far different. All versions start 
 # Format (Versions 1 and 2)
 Field | Type | Size (bytes) | Condition | Description
 ------|------|--------------|-----------|-------------
-header | [SKL v1-2 File Header](https://github.com/lispascal/lolblender/wiki/LoL-Skeleton-File-Format-(.SKL)#skl-file-header-versions-1-and-2)  | 20	  | | Holds numBones
-bones | [SKL v1-2 Bone Data](https://github.com/lispascal/lolblender/wiki/LoL-Skeleton-File-Format-(.SKL)#single-bone-data-versions-1-and-2) * \[numBones\]  | 88 * numBones | | 
+header | [SKL v1-2 File Header](LoL-Skeleton-File-Format-(.SKL)#skl-file-header-versions-1-and-2)  | 20	  | | Holds numBones
+bones | [SKL v1-2 Bone Data](LoL-Skeleton-File-Format-(.SKL)#single-bone-data-versions-1-and-2) * \[numBones\]  | 88 * numBones | | 
 numBoneIDs | int | 4 | version == 2 | Holds number of bone IDs referred to by the Reordered Bone List
 Reordering | int * \[numBoneIDs\] | 4 * numBoneIDs  | version == 2 | A reordered list of the bones (by ID) above. It seems in version 2, this was put in so that order of bones in file didn't have to correspond to ID #
 
